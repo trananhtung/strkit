@@ -1,5 +1,5 @@
 {
-  "name": "strkit",
+  "name": "@billdaddy/strkit",
   "version": "0.1.0",
   "description": "Tiny, type-safe string utilities — truncate, template, escapeHtml/escapeRegExp, dedent, center, and prefix/suffix helpers. Zero dependencies.",
   "keywords": [
